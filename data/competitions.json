@@ -9,14 +9,17 @@
         "333",
         "222",
         "444",
+        "555",
+        "333bf",
         "clock",
         "pyram",
         "skewb",
+        "sq1",
         "fto"
       ],
       "id": "CanamaresOpen2027",
       "name": "Cañamares Open 2027",
-      "registration_close": "2026-12-19T22:59:00.000Z",
+      "registration_close": "2026-12-27T22:59:00.000Z",
       "registration_open": "2026-11-17T16:00:00.000Z",
       "schedule": [
         {
@@ -1350,5 +1353,5 @@
       "venue": "[S.U.M. \"La Constancia\"](https://www.sumlaconstancia.com/)"
     }
   },
-  "updated_at": "2026-12-13T06:45:09.948928Z"
+  "updated_at": "2026-12-13T22:37:42.590402Z"
 }
