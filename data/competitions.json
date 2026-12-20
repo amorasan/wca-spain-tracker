@@ -1141,81 +1141,6 @@
       "start_date": "2027-01-03",
       "venue": "[O Vello Cárcere](https://ovellocarceredelugo.gal/)"
     },
-    "MadridChessOpen2026": {
-      "cancelled_at": null,
-      "city": "Madrid",
-      "competitor_limit": 30,
-      "end_date": "2026-12-19",
-      "events": [
-        "333bf",
-        "clock",
-        "minx",
-        "444bf"
-      ],
-      "id": "MadridChessOpen2026",
-      "name": "Move & Clock Madrid Chess Open 2026",
-      "registration_close": "2026-12-12T23:59:00.000Z",
-      "registration_open": "2026-11-16T20:30:00.000Z",
-      "schedule": [
-        {
-          "end": "2026-12-19T13:00:00Z",
-          "name": "4x4x4 Blindfolded, Round 1",
-          "start": "2026-12-19T12:00:00Z"
-        },
-        {
-          "end": "2026-12-19T12:00:00Z",
-          "name": "Categorías no oficiales | Unofficial events",
-          "start": "2026-12-19T10:30:00Z"
-        },
-        {
-          "end": "2026-12-19T14:00:00Z",
-          "name": "Comida y montaje | Lunch and set up",
-          "start": "2026-12-19T13:00:00Z"
-        },
-        {
-          "end": "2026-12-19T14:15:00Z",
-          "name": "Registro | Check-in",
-          "start": "2026-12-19T14:00:00Z"
-        },
-        {
-          "end": "2026-12-19T15:00:00Z",
-          "name": "Clock, Round 1",
-          "start": "2026-12-19T14:15:00Z"
-        },
-        {
-          "end": "2026-12-19T17:00:00Z",
-          "name": "Ajedrez | Chess",
-          "start": "2026-12-19T15:45:00Z"
-        },
-        {
-          "end": "2026-12-19T17:45:00Z",
-          "name": "Clock, Round 2",
-          "start": "2026-12-19T17:00:00Z"
-        },
-        {
-          "end": "2026-12-19T15:45:00Z",
-          "name": "3x3x3 Blindfolded, Round 1",
-          "start": "2026-12-19T15:00:00Z"
-        },
-        {
-          "end": "2026-12-19T18:45:00Z",
-          "name": "Megaminx, Round 1",
-          "start": "2026-12-19T17:45:00Z"
-        },
-        {
-          "end": "2026-12-19T19:15:00Z",
-          "name": "Clock, Round 3",
-          "start": "2026-12-19T18:45:00Z"
-        },
-        {
-          "end": "2026-12-19T19:35:00Z",
-          "name": "Entrega de premios | Awards",
-          "start": "2026-12-19T19:15:00Z"
-        }
-      ],
-      "start_date": "2026-12-19",
-      "venue": "[Ajedrez con Cabeza](https://ajedrezconcabeza.com/)"
-    },
     "TarracoOpen2027": {
       "cancelled_at": null,
       "city": "Tarragona",
@@ -1566,5 +1491,5 @@
       "venue": "[S.U.M. \"La Constancia\"](https://www.sumlaconstancia.com/)"
     }
   },
-  "updated_at": "2026-12-19T22:47:46.778917Z"
+  "updated_at": "2026-12-20T01:41:33.523209Z"
 }
