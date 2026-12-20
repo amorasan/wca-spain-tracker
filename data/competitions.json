@@ -1371,6 +1371,141 @@
       "start_date": "2027-01-02",
       "venue": "La Perrera"
     },
+    "VelillaOpen2027": {
+      "cancelled_at": null,
+      "city": "Velilla de San Antonio, Madrid",
+      "competitor_limit": 64,
+      "end_date": "2027-03-14",
+      "events": [
+        "333",
+        "222",
+        "444",
+        "555",
+        "666",
+        "clock",
+        "minx",
+        "pyram",
+        "skewb"
+      ],
+      "id": "VelillaOpen2027",
+      "name": "Velilla Open 2027",
+      "registration_close": "2027-02-26T20:00:00.000Z",
+      "registration_open": "2027-01-07T20:00:00.000Z",
+      "schedule": [
+        {
+          "end": "2027-03-13T08:15:00Z",
+          "name": "Check-in",
+          "start": "2027-03-13T07:45:00Z"
+        },
+        {
+          "end": "2027-03-13T09:30:00Z",
+          "name": "2x2x2 Cube, Round 1",
+          "start": "2027-03-13T08:30:00Z"
+        },
+        {
+          "end": "2027-03-13T08:30:00Z",
+          "name": "Tutorial for new competitors",
+          "start": "2027-03-13T08:15:00Z"
+        },
+        {
+          "end": "2027-03-13T10:30:00Z",
+          "name": "6x6x6 Cube, Round 1",
+          "start": "2027-03-13T09:30:00Z"
+        },
+        {
+          "end": "2027-03-13T11:30:00Z",
+          "name": "5x5x5 Cube, Round 1",
+          "start": "2027-03-13T10:30:00Z"
+        },
+        {
+          "end": "2027-03-13T14:55:00Z",
+          "name": "Pyraminx, Round 1",
+          "start": "2027-03-13T14:05:00Z"
+        },
+        {
+          "end": "2027-03-13T14:05:00Z",
+          "name": "Lunch",
+          "start": "2027-03-13T12:20:00Z"
+        },
+        {
+          "end": "2027-03-13T12:20:00Z",
+          "name": "Skewb, Round 1",
+          "start": "2027-03-13T11:30:00Z"
+        },
+        {
+          "end": "2027-03-13T15:55:00Z",
+          "name": "Megaminx, Round 1",
+          "start": "2027-03-13T14:55:00Z"
+        },
+        {
+          "end": "2027-03-13T17:10:00Z",
+          "name": "3x3x3 Cube, Round 1",
+          "start": "2027-03-13T15:55:00Z"
+        },
+        {
+          "end": "2027-03-13T18:10:00Z",
+          "name": "4x4x4 Cube, Round 1",
+          "start": "2027-03-13T17:10:00Z"
+        },
+        {
+          "end": "2027-03-14T09:15:00Z",
+          "name": "3x3x3 Cube, Round 2",
+          "start": "2027-03-14T08:00:00Z"
+        },
+        {
+          "end": "2027-03-14T10:10:00Z",
+          "name": "4x4x4 Cube, Round 2",
+          "start": "2027-03-14T09:45:00Z"
+        },
+        {
+          "end": "2027-03-14T10:35:00Z",
+          "name": "Megaminx, Round 2",
+          "start": "2027-03-14T10:10:00Z"
+        },
+        {
+          "end": "2027-03-14T10:55:00Z",
+          "name": "Pyraminx, Round 2",
+          "start": "2027-03-14T10:35:00Z"
+        },
+        {
+          "end": "2027-03-14T11:35:00Z",
+          "name": "2x2x2 Cube, Round 2",
+          "start": "2027-03-14T11:15:00Z"
+        },
+        {
+          "end": "2027-03-14T11:15:00Z",
+          "name": "Skewb, Round 2",
+          "start": "2027-03-14T10:55:00Z"
+        },
+        {
+          "end": "2027-03-14T12:50:00Z",
+          "name": "3x3x3 Cube, Round 3",
+          "start": "2027-03-14T11:50:00Z"
+        },
+        {
+          "end": "2027-03-14T13:15:00Z",
+          "name": "Awards",
+          "start": "2027-03-14T12:50:00Z"
+        },
+        {
+          "end": "2027-03-13T19:00:00Z",
+          "name": "Clock, Round 1",
+          "start": "2027-03-13T18:10:00Z"
+        },
+        {
+          "end": "2027-03-14T09:45:00Z",
+          "name": "5x5x5 Cube, Round 2",
+          "start": "2027-03-14T09:15:00Z"
+        },
+        {
+          "end": "2027-03-14T11:50:00Z",
+          "name": "Setup 3x3 final",
+          "start": "2027-03-14T11:35:00Z"
+        }
+      ],
+      "start_date": "2027-03-13",
+      "venue": "[CEIP Valdemera](https://www.educa2.madrid.org/web/centro.cp.valdemera.velilla)"
+    },
     "VilladeCatralReOpen2027": {
       "cancelled_at": null,
       "city": "Villa de Catral, Alicante",
@@ -1491,5 +1626,5 @@
       "venue": "[S.U.M. \"La Constancia\"](https://www.sumlaconstancia.com/)"
     }
   },
-  "updated_at": "2026-12-20T07:38:39.752694Z"
+  "updated_at": "2026-12-20T14:05:48.641979Z"
 }
