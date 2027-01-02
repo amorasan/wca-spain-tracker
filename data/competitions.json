@@ -11,13 +11,13 @@
         "444",
         "333bf",
         "333oh",
+        "fto",
         "pyram",
         "skewb",
         "sq1",
         "444bf",
         "555bf",
-        "333mbf",
-        "fto"
+        "333mbf"
       ],
       "id": "AmoreAmorebietaOpen2027",
       "name": "Amore Amorebieta Open 2027",
@@ -215,10 +215,10 @@
         "555",
         "333bf",
         "clock",
+        "fto",
         "pyram",
         "skewb",
-        "sq1",
-        "fto"
+        "sq1"
       ],
       "id": "CanamaresOpen2027",
       "name": "Cañamares Open 2027",
@@ -346,10 +346,10 @@
         "555",
         "333bf",
         "clock",
+        "fto",
         "minx",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "CartagenaUPCTOpen2027",
       "name": "Cartagena UPCT Open 2027",
@@ -500,10 +500,10 @@
         "222",
         "444",
         "clock",
+        "fto",
         "minx",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "ChapineriaOpen2027",
       "name": "Chapinería Open 2027",
@@ -600,14 +600,14 @@
         "333fm",
         "333oh",
         "clock",
+        "fto",
         "minx",
         "pyram",
         "skewb",
         "sq1",
         "444bf",
         "555bf",
-        "333mbf",
-        "fto"
+        "333mbf"
       ],
       "id": "CoriaSoRalAlbur2027",
       "name": "Coria SoR al Albur 2027",
@@ -754,10 +754,10 @@
         "444",
         "555",
         "333bf",
+        "fto",
         "pyram",
         "skewb",
-        "sq1",
-        "fto"
+        "sq1"
       ],
       "id": "EcijaOpen2027",
       "name": "Écija Open 2027",
@@ -893,10 +893,10 @@
         "333bf",
         "333fm",
         "clock",
+        "fto",
         "sq1",
         "444bf",
-        "555bf",
-        "fto"
+        "555bf"
       ],
       "id": "ElVellonOpen2027",
       "name": "El Vellón Open 2027",
@@ -1063,11 +1063,11 @@
         "333",
         "222",
         "444",
+        "fto",
         "minx",
         "pyram",
         "skewb",
-        "sq1",
-        "fto"
+        "sq1"
       ],
       "id": "LaRiojaOpen2027",
       "name": "La Rioja Open 2027",
@@ -1209,9 +1209,9 @@
         "444",
         "333bf",
         "clock",
+        "fto",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "LugoOpen2027",
       "name": "Lugo Open 2027",
@@ -1308,10 +1308,10 @@
         "444",
         "555",
         "clock",
+        "fto",
         "minx",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "TarracoOpen2027",
       "name": "Tarraco Open 2027",
@@ -1434,9 +1434,9 @@
       "end_date": "2027-01-02",
       "events": [
         "222",
+        "fto",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "UrteBerriFTOn2027",
       "name": "Urte Berri FTOn 2027",
@@ -1673,9 +1673,9 @@
         "444",
         "333bf",
         "333oh",
+        "fto",
         "pyram",
-        "skewb",
-        "fto"
+        "skewb"
       ],
       "id": "VilladeCatralReOpen2027",
       "name": "Villa de Catral ReOpen 2027",
@@ -1782,5 +1782,5 @@
       "venue": "[S.U.M. \"La Constancia\"](https://www.sumlaconstancia.com/)"
     }
   },
-  "updated_at": "2027-01-02T02:33:48.190083Z"
+  "updated_at": "2027-01-02T09:56:28.726096Z"
 }
